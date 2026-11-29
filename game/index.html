@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberglass Duel</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #07060c; }
+  body { display: grid; place-items: center; }
+  #stage { display: block; width: 100vw; height: 100vh; object-fit: contain; background: #07060c; touch-action: none; }
+  #hint { position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%); font: 12px/1.4 ui-sans-serif, system-ui, sans-serif; color: #8d84a6; letter-spacing: .12em; text-transform: uppercase; }
+  #live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720" aria-label="Emberglass Duel: a two-player fighting game. Kestrel fights Wren on the Emberglass bridge."></canvas>
+<p id="live" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
